@@ -16,3 +16,7 @@ El ejercicio de la pizzeria solo requeria implementar este patron de diseño par
 
 ### Juego Espacial 
 
+<img width="1853" height="771" alt="image" src="https://github.com/user-attachments/assets/d3f94956-c1b6-4088-8eb3-2ca0b3105863" />
+
+
+
